@@ -45,9 +45,21 @@
 
 | komento | tapahtuma |
 |---------|-----------|
-||
-||
-||
-||
-||
+| adduser | lisää käyttäjä
+| userdel| poista käyttäjä
+| groupadd | lisää ryhmä
+| cgroupdel | poista ryhmä
+| newusers | uusi käyttäjä
+| passwd | määritetään salasana
+| whoami | tunnistaa millä tunnuksella tehdään asioita
+| chmod | käyttö oikeudet
+
+| komento | tapahtuma |
+|---------|-----------|
+| ifconfig | verkkokortin tiedot
+| ping | liikenteen testaus
+| route |
+| nslookup |
+
+
 
